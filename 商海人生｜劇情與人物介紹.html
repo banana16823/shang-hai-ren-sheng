@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>商海人生｜劇情與人物介紹</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;900&family=Noto+Sans+TC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f1b2d;--bg2:#17263d;--ink:#eef1f5;--mute:#9fb0c6;--red:#e5383b;--gold:#d4a937;--line:#2a3d5a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#f3f5f8;--bg2:#fff;--ink:#14213d;--mute:#52627a;--red:#c1272d;--gold:#8a6a0a;--line:#d3dae5}}
+:root[data-theme="light"]{--bg:#f3f5f8;--bg2:#fff;--ink:#14213d;--mute:#52627a;--red:#c1272d;--gold:#8a6a0a;--line:#d3dae5}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(60px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.8 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+h1,h2,h3{font-family:"Noto Serif TC","Songti TC",serif;margin:0;line-height:1.3}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;padding:8px 12px;overflow-x:auto}
+nav a{color:var(--mute);text-decoration:none;padding:6px 14px;border-radius:99px;white-space:nowrap;font-size:15px}
+nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--bg2);outline:none}
+.ticker{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;font-size:14px;padding:6px 0}
+.ticker div{display:inline-block;padding-left:100%;animation:tk 38s linear infinite}
+@keyframes tk{to{transform:translateX(-100%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none;padding-left:12px}}
+.hero{padding:56px 20px 40px;max-width:880px;margin:auto;position:relative}
+.hero h1{font-weight:900;font-size:clamp(64px,22vw,150px);letter-spacing:.04em;line-height:1}
+.hero p.sub{font-family:"Noto Serif TC",serif;font-size:clamp(18px,4.5vw,26px);color:var(--gold);margin:14px 0 18px}
+.hero p{max-width:34em;color:var(--mute)}
+.hero svg{display:block;width:100%;height:90px;margin-top:26px}
+section{max-width:880px;margin:auto;padding:44px 20px}
+h2{font-size:28px;margin-bottom:6px}
+.lead{color:var(--mute);margin:0 0 22px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;align-items:center}
+button.chip{font:inherit;font-size:14px;color:var(--ink);background:var(--bg2);border:1px solid var(--line);border-radius:99px;padding:6px 14px;cursor:pointer}
+button.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+button.chip:focus-visible{outline:2px solid var(--gold)}
+.page{display:none}.page.on{display:block}
+nav a[aria-current="page"]{color:#fff;background:var(--red)}
+.enter{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.enter a{color:var(--ink);text-decoration:none;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:10px 18px;font-family:"Noto Serif TC",serif}
+.enter a:hover,.enter a:focus-visible{border-color:var(--gold);outline:none}
+.tl{border-left:2px solid var(--line);margin-left:6px}
+.act{position:relative;padding:0 0 28px 22px}
+.act::before{content:"";position:absolute;left:-7px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--red)}
+.act h3{font-size:20px}.act small{color:var(--gold)}
+.act p{margin:6px 0 0;color:var(--mute)}
+.spoil{transition:filter .25s}
+body.hide .spoil{filter:blur(6px);user-select:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.card{background:var(--bg2);border:1px solid var(--line);border-left:4px solid var(--c,var(--gold));border-radius:6px;padding:16px}
+.card[hidden]{display:none}
+.card h3{font-size:20px}
+.card .role{color:var(--c,var(--gold));font-size:14px;margin:2px 0 8px}
+.card p{margin:0;font-size:15px;color:var(--mute);line-height:1.7}
+.f-lai{--c:#d4a937}.f-ally{--c:#e5383b}.f-dark{--c:#8f8fc7}.f-other{--c:#3fae8c}
+.quote{border-left:3px solid var(--gold);padding:4px 0 4px 16px;margin:0 0 22px}
+.quote p{font-family:"Noto Serif TC",serif;font-size:19px;margin:0}
+.quote cite{color:var(--mute);font-size:14px;font-style:normal}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:30px 20px 50px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body class="hide">
+<nav><a href="#home">首頁</a><a href="#plot">劇情介紹</a><a href="#cast">人物介紹</a><a href="#quotes">經典台詞</a><a href="#film">戲中戲</a></nav>
+<div class="ticker"><div>賴氏集團 4000億 ▼ ｜ 第一銀行 易主 ▲ ｜ 世新大學 債權接管中 ｜ 胡林施戰略聯盟 成立 ｜ 山峰傳媒 結盟賴氏 ▲ ｜ 鄭詠慈 資金入場 ｜ 《殺手小安》 籌拍中 ｜</div></div>
+
+<header class="hero page" id="home">
+<h1>商海人生</h1>
+<p class="sub">買得到合約，買不到控制權。</p>
+<p>四千億集團總裁賴泰然，一手策劃收購與斷貸，卻被潛伏多年的特助反咬。銀行、大學、媒體、黑幫，每一方都在下注，每一個盟友都可能翻臉。</p>
+<svg viewBox="0 0 400 90" preserveAspectRatio="none" aria-hidden="true"><polyline fill="none" stroke="#e5383b" stroke-width="3" points="0,70 40,60 70,66 110,40 150,48 190,20 230,52 270,30 310,74 350,36 400,10"/></svg>
+<div class="enter"><a href="#plot">看劇情</a><a href="#cast">認識人物</a><a href="#quotes">經典台詞</a><a href="#film">戲中戲</a></div>
+</header>
+
+<section class="page" id="plot">
+<h2>劇情介紹</h2>
+<p class="lead">全劇分為七個階段。內容含大量轉折，預設已模糊處理。</p>
+<div class="tools"><button class="chip" id="sp" aria-pressed="false">顯示劇透</button></div>
+<div class="tl">
+<div class="act"><h3>收購之戰</h3><small>賴氏 vs 林氏</small><p>賴泰然要併購林氏集團，被總裁林 Lora 拒絕。他打點高層，準備明早抽走第一銀行五十億貸款逼她就範。</p></div>
+<div class="act"><h3>胡芷綺入局</h3><small>銀行易主</small><p>第一銀行被胡氏集團全資收購，抽銀根計畫落空，胡芷綺還追加三十億授信力挺林氏。</p></div>
+<div class="act"><h3>世新風暴</h3><small>傳媒與校園</small><p>賴泰然溢價兩成買下世新大學，要掐住傳媒命脈。校董之母嘉玲卻帶來施氏的策略聯盟協議，「胡林施戰略聯盟」成立並聯手封殺賴氏。</p></div>
+<div class="act"><h3>賴陳聯盟</h3><small>反擊</small><p>賴泰然拜訪山峰傳媒執行長陳泓旭，結成「賴陳聯盟」，並買斷世新背後的巨額債權，啟動債權人接管程序。</p></div>
+<div class="act"><h3>特助之反</h3><small>身世與股權</small><p class="spoil">陳小弟摘下識別證，自稱陳之芃，是林氏安插的臥底，也是二十年前被賴氏逼垮的陳家後人。他揭露賴泰然並非賴家親生，並取得賴氏三成五股權。賴泰然被逼到牆角，重金聘請前綠扁帽殺手小安展開獵殺。</p></div>
+<div class="act"><h3>失憶者與巴黎</h3><small>真假難辨</small><p class="spoil">賴泰然在海邊救起失憶的劉永皓，調查後發現他是胡芷綺安排的棋子，同時也是真正的賴家血脈。賴泰然把他送到巴黎，讓他沉迷夜店與電影理論。同時，「陳泓旭」其實是陳之芃假扮，衝進辦公室奪權的當下，鍾睿謙的特務趁亂救走賴泰然。</p></div>
+<div class="act"><h3>黑白兩道與電影</h3><small>戰線擴大</small><p class="spoil">鍾睿謙、鄭詠慈、張道平加入賴方；海外大姐頭 Jolin 加入胡林施陳。此時世新教授林柏瑜來電，說要把整場商戰拍成電影，片名是《殺手小安》。小安接到採訪邀請後，又收到一通自稱「真正投資人」的神祕電話。</p></div>
+</div>
+</section>
+
+<section class="page" id="cast">
+<h2>人物介紹</h2>
+<p class="lead">依陣營篩選，一共十六位。</p>
+<div class="tools" id="flt">
+<button class="chip" data-f="all" aria-pressed="true">全部</button>
+<button class="chip" data-f="lai" aria-pressed="false">賴氏陣營</button>
+<button class="chip" data-f="ally" aria-pressed="false">胡林施陳聯盟</button>
+<button class="chip" data-f="dark" aria-pressed="false">黑白兩道</button>
+<button class="chip" data-f="other" aria-pressed="false">影像與其他</button>
+</div>
+<div class="grid" id="grid"></div>
+</section>
+
+<section class="page" id="quotes">
+<h2>經典台詞</h2>
+<p class="lead">每一句都是一次攤牌。</p>
+<div class="quote"><p>商場如戰場，收購是商業決策，不是慈善事業。</p><cite>賴泰然</cite></div>
+<div class="quote"><p>商場上，過早開香檳的人，往往死得最快。</p><cite>賴泰然</cite></div>
+<div class="quote"><p>你買得到合約，買不到控制權。</p><cite>林 Lora</cite></div>
+<div class="quote"><p>他不是棋子，他才是那個真正下棋的人。</p><cite>胡芷綺</cite></div>
+<div class="quote"><p>在我的準星裡，沒有難題，只有死人。</p><cite>小安</cite></div>
+<div class="quote"><p>沒有看過《斷了氣》的人，沒資格跟我坐同一桌！</p><cite>劉永皓（Leo）</cite></div>
+</section>
+
+<section class="page" id="film">
+<h2>戲中戲：《殺手小安》</h2>
+<p class="lead">林柏瑜教授想把這場商戰拍成真實影像電影，賴泰然搶著當製作人，卻發現片名指向自己最不想被挖的秘密。這部電影背後的真正投資人是誰，全劇至此仍未揭曉。</p>
+</section>
+
+<footer>《商海人生》對白本粉絲介紹頁。劇中人物與情節皆為虛構。</footer>
+
+<script>
+var C=[
+["賴泰然","賴氏集團總裁","lai","市值四千億集團的掌門人，手段強硬、自信到近乎傲慢。身世被揭穿後，不惜動用黑道反撲，卻也在失去特助後才發現自己早已離不開他。"],
+["陳之芃（陳小弟）","特助／林氏臥底","ally","跟在賴泰然身邊多年，原是被賴氏逼垮的陳家後人。揭牌後奪走股權，之後又假扮陳泓旭回頭殺進賴氏。"],
+["胡芷綺","胡氏集團總裁","ally","突然買下第一銀行，成為胡林施聯盟的資金與布局核心，總是比賴泰然早一步。"],
+["林 Lora","林氏集團總裁","ally","寧可倒閉也不賣給賴氏，掌控全球物流網絡，脾氣直接。"],
+["施宇庭","施氏集團總裁","ally","與胡芷綺聯手搶下世新董事會關鍵席次，是聯盟中的合作夥伴。"],
+["嘉玲","周成虎之母","ally","闖進董事會翻轉收購案的氣勢型人物，笑著把賴泰然的合約說成廢紙。"],
+["周成虎","世新大學校董","lai","嘴上談辦學情懷，最後仍為兩成溢價簽字，被賴泰然請出會議室。"],
+["陳泓旭","山峰傳媒執行長","lai","掌握內容與黃金頻道，與賴泰然結盟。後來登場的「陳泓旭」其實由陳之芃假扮。"],
+["Andy","陳泓旭的貼身保鑣","lai","體格壯碩，替假泓旭制住賴泰然，卻被特務一記手刀放倒。"],
+["小安","殺手／前綠扁帽","lai","美軍特種部隊退役，只接暗網前三名懸賞。他的任務結果留下破綻，後來成為電影主角。"],
+["劉永皓（Leo）","失憶者／真正的賴家血脈","other","海邊獲救，被安排到巴黎成為滿口法國新浪潮的夜店浪蕩子。"],
+["鍾睿謙","地下教父","dark","制霸世新與景美的黑白兩道人物，派特務救走賴泰然，與 Jolin 有舊帳。"],
+["鄭詠慈","資本巨鱷","dark","乘直升機登場，出資狙擊第一銀行與林氏，氣場冷豔。"],
+["張道平","情報駭客","dark","在景美地下情報室一根接一根抽菸，能駭進 Jolin 的離岸資金中轉站。"],
+["Jolin","海外黑幫大姐頭","ally","握有龐大海外資金，因小弟之死與鍾睿謙結下舊怨，宣布加入胡林施陳聯盟。"],
+["林柏瑜","世新大學教授","other","想拍攝真實影像電影《殺手小安》，把整場商戰記錄下來。"]
+];
+var g=document.getElementById("grid");
+C.forEach(function(p){var d=document.createElement("div");d.className="card f-"+p[2];d.dataset.f=p[2];
+var h=document.createElement("h3");h.textContent=p[0];var r=document.createElement("div");r.className="role";r.textContent=p[1];
+var t=document.createElement("p");t.textContent=p[3];d.append(h,r,t);g.append(d)});
+document.getElementById("flt").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+this.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+var f=b.dataset.f;g.querySelectorAll(".card").forEach(function(c){c.hidden=f!=="all"&&c.dataset.f!==f})});
+var sp=document.getElementById("sp");
+sp.addEventListener("click",function(){var h=document.body.classList.toggle("hide");sp.setAttribute("aria-pressed",!h);sp.textContent=h?"顯示劇透":"隱藏劇透"});
+function route(){var k=location.hash.slice(1);var pages=document.querySelectorAll(".page");var ok=false;pages.forEach(function(p){if(p.id===k)ok=true});if(!ok)k="home";
+pages.forEach(function(p){p.classList.toggle("on",p.id===k)});
+document.querySelectorAll("nav a").forEach(function(a){if(a.getAttribute("href")==="#"+k)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
+window.scrollTo(0,0)}
+addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
